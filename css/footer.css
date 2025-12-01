@@ -1,0 +1,27 @@
+.footer {
+    height: 20px;
+    background-color: #36383F;
+    color: #fffafa;
+    /* flexbox container */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #7E7C7C;
+    font-size: 20px;
+    
+}
+.footer > .codepen {
+   
+   font-family: "Lato", sans-serif;
+    border-right: 1px solid #7E7C7C;
+    padding: 14px;
+    margin: 10px;
+    
+}
+.negrita {
+    font-family: 'Bauhaus 93', sans-serif;
+    
+}

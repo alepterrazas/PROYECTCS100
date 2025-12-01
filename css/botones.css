@@ -1,0 +1,19 @@
+.boton-verde {
+    background-color: #4BCE79;
+    color: rgb(7, 7, 7);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 1px;
+    cursor: pointer;
+    font-size: 30px;
+}
+.boton-negro {
+    background-color: #090909;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 1px;
+    cursor: pointer;
+    font-size: 30px;
+    font-weight: bold;
+}
